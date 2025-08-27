@@ -1,0 +1,70 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  width: 100%;
+  height: 500px;
+    background:linear-gradient(to right ,#87cefa,#ffffff);
+
+}
+.weatherbox h1{
+  text-align: center;
+  margin-top: 10px;
+}
+form{
+display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 2rem;
+}  
+form input{
+   flex-basis: 30%;
+   padding: 10px;
+   background-color: rgb(229, 233, 236);
+   border-radius: 3px;
+}
+form button{
+  flex-basis: 10%;
+  padding: 10px;
+     background-color: rgb(229, 233, 236);
+     border-radius: 4px;
+     
+
+}
+form button:hover{
+  background-color: rgba(34, 202, 34, 0.527);
+  
+}
+.weathercheck{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+
+}
+.weathermap{
+  background-color: rgba(255,255,255,0.3);
+  height: 35vh;
+  width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0,0,0,0.6);
+  margin-top: 50px;
+  
+}
+.weathermap h3{
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.weathermap h2{
+    font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  
+
+}
+.weathermap p{
+  margin-bottom: 5px;
+}
